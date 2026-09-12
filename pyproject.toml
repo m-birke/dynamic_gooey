@@ -11,11 +11,14 @@ requires-python = ">=3.7"
 license = "MIT"
 license-files = ["LICENSE"]
 keywords = [
+<<<<<<< before updating
   "gooey",
   "gui",
   "yaml",
   "json",
   "jsonpath",
+=======
+>>>>>>> after updating
 ]
 authors = [
   { name = "m-birke", email = "wesci@web.de" },
@@ -32,15 +35,19 @@ classifiers = [
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
   "Programming Language :: Python :: Implementation :: CPython",
   "Operating System :: Microsoft :: Windows",
   "Operating System :: POSIX :: Linux",
 ]
 dependencies = [
+<<<<<<< before updating
   "dpath",
   "gooey",
   "jsonpath-ng",
   "pyyaml",
+=======
+>>>>>>> after updating
 ]
 
 [project.urls]
@@ -56,9 +63,10 @@ build.targets.wheel.packages = ["src/dygo/"]
 
 [tool.hatch.version]
 source = "vcs"
-raw-options = {version_scheme = "guess-next-dev"}
+raw-options = {version_scheme = "only-version", local_scheme = "no-local-version"}
 
 [tool.hatch.envs.default]
+installer = "uv"
 path = "./.hatch/default"
 dependencies = [
   "coverage[toml]>=6.5",
@@ -77,9 +85,14 @@ cov = [
 ]
 
 [[tool.hatch.envs.all.matrix]]
+<<<<<<< before updating
 python = ["3.7", "3.8", "3.9", "3.10", "3.11", "3.12", "3.13"]
+=======
+python = ["3.10", "3.11", "3.12", "3.13", "3.14"]
+>>>>>>> after updating
 
 [tool.hatch.envs.types]
+installer = "uv"
 path = "./.hatch/types"
 extra-dependencies = [
   "mypy>=1.0.0",
@@ -144,6 +157,7 @@ ban-relative-imports = "all"
 # Tests can use magic values, assertions, and relative imports
 "tests/**/*" = ["PLR2004", "S101", "TID252"]
 
+<<<<<<< before updating
 [[tool.mypy.overrides]]
 module = [
   "gooey",
@@ -151,6 +165,12 @@ module = [
 ]
 follow_untyped_imports = true
 #ignore_missing_imports = true
+=======
+[tool.mypy]
+check_untyped_defs = true
+follow_untyped_imports = true
+ignore_missing_imports = true
+>>>>>>> after updating
 
 [tool.coverage.run]
 source_pkgs = ["dygo", "tests"]
