@@ -1,3 +1,4 @@
+<<<<<<< before updating
 # Dynamic Gooey Changelog
 
 ## 0.3.1 (2025-11-04)
@@ -17,3 +18,10 @@
 ## 0.1.0 (2023-11-25)
 
 - MVP working w/ limitations
+=======
+# `dygo` Changelog
+
+## 0.1.0 (YYYY-MM-DD)
+
+- ...
+>>>>>>> after updating
